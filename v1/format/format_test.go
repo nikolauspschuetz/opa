@@ -421,6 +421,7 @@ var astAlteringTestFiles = map[string]bool{
 	"testfiles/v1/test_issue_5449_with_contains_ref_rule.rego": true,
 	"testfiles/v1/test_issue_5449_with_ref_rule.rego":          true,
 	"testfiles/v1/test_issue_5798.rego":                        true,
+	"testfiles/v1/test_issue_9639.rego":                        true,
 	"testfiles/v1/test_ref_heads.rego":                         true,
 	"testfiles/v1/test_unicode.rego":                           true,
 	"testfiles/v1/test_with.rego":                              true,

@@ -1,0 +1,7 @@
+package p
+
+r1 := 1
+
+r2[r1] := true
+
+r3[input.x] := true
